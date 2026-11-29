@@ -23,4 +23,4 @@ Me apasiona crear aplicaciones web funcionales y con una excelente experiencia d
 
 **📫 Cómo contactarme:**
 *   [Mi perfil de LinkedIn](https://www.linkedin.com/in/sara-rodriguez-dev/)
-*   📧 Correo: Saiita1104@gmail.com
+*   📧 Correo: Assppidd@gmail.com
