@@ -6,11 +6,17 @@ Me apasiona crear aplicaciones web funcionales y con una excelente experiencia d
 
 ---
 
-**💻 Mi Stack Tecnológico:**
-*   **Frontend:** React, TypeScript, JavaScript, HTML5, CSS3 (Vanilla).
-*   **Backend:** PHP, Python.
-*   **Bases de Datos:** MySQL, Supabase.
-*   **Herramientas:** Git, GitHub, Vercel, Figma, Notion, Slack.
+💻 Mi Stack Tecnológico:
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
