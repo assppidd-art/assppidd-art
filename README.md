@@ -25,7 +25,7 @@ Me apasiona crear aplicaciones web funcionales y con una excelente experiencia d
 *   🖥️ **[Museo del SO](https://github.com/assppidd-art/Museo-SO):** Simulador web interactivo sobre sistemas operativos (React, TypeScript). [Ver en vivo](https://museo-del-sistema-op-11zx.bolt.host)
 *   🔮 **[Mi Grimorio](https://github.com/assppidd-art/Mi-Grimorio):** Sitio web temático con componentes interactivos avanzados usando CSS puro.
 *   🌟 **[Niño Dorado Ticketing](https://github.com/assppidd-art/el-nino-dorado-ticketing):** Plataforma web para la venta de entradas de una obra de teatro infantil. [Ver en vivo](https://el-nino-dorado-ticke-mb3b.bolt.host) 
-*   ç  **[simulador-sistema-solar-python](https://github.com/assppidd-art/simulador-sistema-solar-python):**
+*   🌌 **[simulador-sistema-solar-python](https://github.com/assppidd-art/simulador-sistema-solar-python):** Sistema Solar - Simulación 3D y Gestión de Cuerpos Celestes
 ---
 
 **📫 Cómo contactarme:**
